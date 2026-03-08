@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1C Klassi Leht</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f8;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="max-w-5xl mx-auto px-4">
+        
+        <!-- Ülemine menüü -->
+        <nav class="flex justify-between items-center py-8">
+            <div class="text-4xl font-black text-slate-800 tracking-tight">1C</div>
+            <div class="flex space-x-2 text-sm md:text-base">
+                <a href="#" class="bg-[#3498db] hover:bg-[#2980b9] transition-colors text-white font-medium py-2 px-4 md:px-5 rounded shadow-sm">Avaleht</a>
+                <a href="#tunniplaan" class="bg-[#3498db] hover:bg-[#2980b9] transition-colors text-white font-medium py-2 px-4 md:px-5 rounded shadow-sm">Tunniplaan</a>
+                <a href="#menyy" class="bg-[#3498db] hover:bg-[#2980b9] transition-colors text-white font-medium py-2 px-4 md:px-5 rounded shadow-sm">Söögimenüü</a>
+                <a href="#kontakt" class="bg-[#3498db] hover:bg-[#2980b9] transition-colors text-white font-medium py-2 px-4 md:px-5 rounded shadow-sm">Kontakt</a>
+            </div>
+        </nav>
+
+        <main class="space-y-6 pb-12">
+            
+            <!-- Tervituskaardi osa -->
+            <section class="bg-white rounded-xl shadow-sm p-10 border border-gray-100">
+                <h1 class="text-4xl font-bold text-slate-800 mb-6 tracking-tight">Tere tulemast 1C klassi lehele!</h1>
+                <hr class="border-gray-200 mb-6">
+                <p class="text-lg text-gray-600">
+                    Siit leiad värskeima info meie toidumenüü kohta ja saad saata soovitusi lehe täiendamiseks.
+                </p>
+            </section>
+
+            <!-- Tunniplaan koos lõuna ja pikapäevaga -->
+            <section id="tunniplaan" class="bg-white rounded-xl shadow-sm p-10 border border-gray-100 scroll-mt-6">
+                <h2 class="text-2xl font-bold text-slate-800 mb-6">Nädala Tunniplaan</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse text-left">
+                        <thead>
+                            <tr class="border-b-2 border-gray-200 text-gray-600">
+                                <th class="p-3 font-semibold">Kell</th>
+                                <th class="p-3 font-semibold">Esmaspäev</th>
+                                <th class="p-3 font-semibold">Teisipäev</th>
+                                <th class="p-3 font-semibold">Kolmapäev</th>
+                                <th class="p-3 font-semibold">Neljapäev</th>
+                                <th class="p-3 font-semibold">Reede</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-700">
+                            <!-- 1. Tund -->
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3 text-sm text-gray-500">1. tund<br>08:40-10:00</td>
+                                <td class="p-3">Eesti keel</td>
+                                <td class="p-3">Eesti keel</td>
+                                <td class="p-3">Eesti keel</td>
+                                <td class="p-3">Eesti keel</td>
+                                <td class="p-3">Kehaline kasvatus</td>
+                            </tr>
+                            <!-- 2. Tund -->
+                            <tr class="border-b border-gray-100 bg-gray-50">
+                                <td class="p-3 text-sm text-gray-500">2. tund<br>10:30-11:50</td>
+                                <td class="p-3 font-bold text-[#3498db]">Koostöö ja Arvuti</td>
+                                <td class="p-3">Matemaatika</td>
+                                <td class="p-3">Loodusõpetus</td>
+                                <td class="p-3">Matemaatika</td>
+                                <td class="p-3">Muusika</td>
+                            </tr>
+                            
+                            <!-- LÕUNASÖÖK -->
+                            <tr class="border-b-2 border-yellow-200 bg-yellow-50 text-center">
+                                <td class="p-3 text-sm text-gray-500 text-left">11:50-12:25</td>
+                                <td colspan="5" class="p-3 font-bold text-yellow-700 tracking-wider uppercase">🍲 Lõunasöök 🍲</td>
+                            </tr>
+
+                            <!-- 3. Tund -->
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3 text-sm text-gray-500">3. tund<br>12:25-13:45</td>
+                                <td class="p-3">Käeline tegevus</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                            </tr>
+                            <!-- 4. Tund -->
+                            <tr>
+                                <td class="p-3 text-sm text-gray-500">4. tund<br>14:00-15:20</td>
+                                <td class="p-3 text-gray-500 bg-gray-50 rounded-bl-lg">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 text-gray-500 bg-gray-50">Pikapäevarühm</td>
+                                <td class="p-3 font-medium text-gray-400">Koju!</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Toidumenüü -->
+                <section id="menyy" class="bg-white rounded-xl shadow-sm p-10 border border-gray-100 scroll-mt-6">
+                    <h2 class="text-2xl font-bold text-slate-800 mb-6">Täna Menüüs</h2>
+                    <div class="mb-4">
+                        <p class="text-xl text-gray-800 font-medium">Hakklihakaste ja kartul</p>
+                        <p class="text-gray-500 mt-2">Magustoiduks: Õun ja mahl</p>
+                    </div>
+                </section>
+
+                <!-- Kontakt - NÜÜD NETLIFY FORMS TOEGAA! -->
+                <section id="kontakt" class="bg-white rounded-xl shadow-sm p-10 border border-gray-100 scroll-mt-6">
+                    <h2 class="text-2xl font-bold text-slate-800 mb-6">Saada soovitus</h2>
+                    
+                    <!-- Netlify Form algab siit -->
+                    <form name="soovitus" method="POST" data-netlify="true" class="space-y-4">
+                        <input type="text" name="nimi" placeholder="Sinu nimi" required class="w-full p-3 border border-gray-300 rounded focus:border-[#3498db] focus:ring-1 focus:ring-[#3498db] outline-none">
+                        
+                        <textarea name="idee" placeholder="Kirjuta siia oma idee..." required class="w-full p-3 border border-gray-300 rounded h-24 focus:border-[#3498db] focus:ring-1 focus:ring-[#3498db] outline-none"></textarea>
+                        
+                        <button type="submit" class="bg-[#3498db] hover:bg-[#2980b9] text-white font-medium py-2 px-6 rounded transition-colors w-full md:w-auto">
+                            Saada kiri
+                        </button>
+                    </form>
+                    <!-- Netlify Form lõppeb -->
+
+                </section>
+            </div>
+
+        </main>
+        
+        <footer class="text-center py-6 text-gray-500 text-sm border-t border-gray-200">
+            <p>Veebimeister: Kristjan | © 2026 1C Klass</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

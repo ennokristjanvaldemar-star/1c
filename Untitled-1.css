@@ -1,0 +1,125 @@
+/* 1.C Klassi Kodulehe Stiilid */
+
+/* Sujuv liikumine, kui vajutad menüü nuppe */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Üldine taust ja teksti silumine */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #dbeafe 100%);
+    min-height: 100vh;
+    color: #2d3748;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Klaasist stiilis (glassmorphism) sektsioonid */
+section {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border-radius: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Kast tõuseb veidi üles, kui hiirega peale minna */
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Navigatsiooninuppude stiil ja efektid */
+nav a {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* Tunniplaani tabeli stiilid */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+th {
+    background-color: #2d3748;
+    color: white;
+    padding: 1rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* Reale peale minnes muutub taust helesiniseks */
+tr:hover {
+    background-color: rgba(52, 152, 219, 0.03);
+}
+
+/* Kontaktivormi sisestusväljad */
+input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #fcfcfc;
+}
+
+input:focus, textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    background-color: #ffffff;
+    transform: scale(1.01);
+}
+
+/* "Saada kiri" nupu stiil */
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+button[type="submit"]:active {
+    transform: scale(0.95);
+}
+
+/* Logo tekstile värviüleminek */
+.logo-text {
+    background: linear-gradient(to right, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+}
